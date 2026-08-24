@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==== Projet fraud-detection ====
+
+# Data (les datasets ne se commit jamais sur GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# MLflow tracking
+mlruns/
+mlartifacts/
